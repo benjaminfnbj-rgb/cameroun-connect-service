@@ -49,3 +49,13 @@ test('« Bandjoun » reste réservé aux mentions légales (exception de l\'art.
   parcourir(RACINE);
   assert.deepStrictEqual(fautes, [], `« Bandjoun » ne doit apparaître que dans les mentions légales : ${fautes.join(', ')}`);
 });
+
+// Loi n° 2024/017 : le responsable du traitement est identifié. Même identité que les mentions légales.
+for (const [langue, fichier] of [['fr', 'confidentialite.html'], ['en', path.join('en', 'privacy.html')]]) {
+  test(`politique de confidentialité (${langue}) : le responsable du traitement est nommé`, () => {
+    const html = fs.readFileSync(path.join(RACINE, fichier), 'utf8');
+    assert.ok(html.includes('Ets Cameroun Connect Service'), `${langue} : dénomination exacte absente`);
+    assert.ok(html.includes('FEZEU NZALI BENJAMIN JUNIOR'), `${langue} : exploitant absent`);
+    assert.doesNotMatch(html, /a company governed by Cameroonian law/, `${langue} : « company » inexact (entreprise individuelle)`);
+  });
+}
