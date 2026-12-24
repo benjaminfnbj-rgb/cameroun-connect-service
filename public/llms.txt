@@ -1,0 +1,18 @@
+# Ets Cameroun Connect Service (CCS)
+
+> Ets Cameroun Connect Service (CCS) is a Cameroonian technology business. It builds applications, websites and digital services, and publishes the Santé Connect Cameroun platform.
+
+Ets Cameroun Connect Service (CCS) est un établissement technologique camerounais. Il conçoit des applications, des sites web et des services numériques, et édite la plateforme Santé Connect Cameroun.
+
+Exact names: "Ets Cameroun Connect Service" (publisher, also "CCS") and "Santé Connect Cameroun" (its health platform). Not to be confused with other companies or services with similar names. CCS is a technology business, not a health facility. Area served: Cameroon. Languages: French, English.
+
+## Products
+
+- [Santé Connect Cameroun](https://sante.comconnectservice.com/): bilingual health platform, online. Details: https://sante.comconnectservice.com/llms.txt
+
+## Reference pages
+
+- [Home (French)](https://www.comconnectservice.com/)
+- [Home (English)](https://www.comconnectservice.com/en/)
+- [Legal notice / Mentions légales](https://www.comconnectservice.com/mentions-legales.html)
+- [Privacy policy / Confidentialité](https://www.comconnectservice.com/confidentialite.html)
